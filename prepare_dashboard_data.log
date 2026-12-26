@@ -1,0 +1,87 @@
+Loading source files ...
+Building dashboard_kpi_summary.csv ...
+  Saved 16 rows -> dashboard_kpi_summary.csv
+Building dashboard_city_performance.csv ...
+  Saved 4 rows -> dashboard_city_performance.csv
+Building dashboard_hourly_performance.csv ...
+  Saved 4927 rows -> dashboard_hourly_performance.csv
+Building dashboard_experiment_weekly.csv ...
+  Saved 8 rows -> dashboard_experiment_weekly.csv
+Building dashboard_experiment_comparison.csv ...
+  Saved 2 rows -> dashboard_experiment_comparison.csv
+Building dashboard_refund_analysis.csv ...
+  Saved 8 rows -> dashboard_refund_analysis.csv
+Writing DASHBOARD_GUIDE.md ...
+  Saved DASHBOARD_GUIDE.md
+
+=================================================================
+PREPARE DASHBOARD DATA - COMPLETE
+=================================================================
+Output folder : c:\Users\vaths\Downloads\zippto night owl project\PowerBI_Data
+Files created : 7
+
+  dashboard_kpi_summary.csv                            1,193 bytes
+  dashboard_city_performance.csv                         891 bytes
+  dashboard_hourly_performance.csv                   353,310 bytes
+  dashboard_experiment_weekly.csv                        834 bytes
+  dashboard_experiment_comparison.csv                    354 bytes
+  dashboard_refund_analysis.csv                        1,422 bytes
+  DASHBOARD_GUIDE.md                                   8,388 bytes
+
+KPI PREVIEW
+-----------------------------------------------------------------
+  total_delivered_orders_all_weeks                   316981.0  count
+  since_launch_delivered_orders                      173726.0  count
+  since_launch_night_orders                           29343.0  count
+  since_launch_day_orders                            144383.0  count
+  night_order_share_pct                                 16.89  percent
+  aov_night_rs                                         475.08  Rs
+  aov_day_rs                                            575.3  Rs
+  ontime_pct_night                                      80.31  percent
+  ontime_pct_day                                        66.58  percent
+  cm_per_order_night_rs                                -21.52  Rs
+  cm_per_order_day_rs                                   97.17  Rs
+  total_cm_night_rs                                -631513.43  Rs
+  total_cm_day_rs                                 14030313.76  Rs
+  total_fixed_night_store_cost_rs                   2060800.0  Rs
+  refund_rate_night_pct                                  3.71  percent
+  refund_rate_day_pct                                    1.66  percent
+
+CITY PERFORMANCE PREVIEW
+-----------------------------------------------------------------
+     city  night_orders  day_orders  night_cm_per_order_rs  night_ontime_pct  day_ontime_pct
+Bengaluru         10070       48679                  -1.77             80.26           66.46
+ Gurugram          5239       25770                 -50.65             79.92           66.20
+Hyderabad          5061       25581                 -52.14             80.08           66.81
+   Mumbai          8973       44353                  -9.41             80.73           66.81
+
+EXPERIMENT COMPARISON PREVIEW
+-----------------------------------------------------------------
+experiment_group  assigned_customers  customers_with_night_order  night_conversion_rate_pct  total_night_orders  orders_per_assigned_customer  avg_gmv_per_order_rs  avg_cm_per_order_rs  total_cm_rs  pct_lift_vs_control
+         control               20902                        4426                      21.18               13589                        0.6501                474.54                -8.31   -112991.48                 0.00
+   free_delivery               21098                        4542                      21.53               15754                        0.7467                475.54               -32.91   -518521.94                14.86
+
+WEEKLY EXPERIMENT PREVIEW
+-----------------------------------------------------------------
+     week_label  control_orders_per_assigned  fd_orders_per_assigned  weekly_lift_pct
+W1 (2026-09-28)                       0.0794                  0.1084            36.52
+W2 (2026-10-05)                       0.0789                  0.1003            27.12
+W3 (2026-10-12)                       0.0851                  0.0954            12.10
+W4 (2026-10-19)                       0.0790                  0.0904            14.43
+W5 (2026-10-26)                       0.0801                  0.0883            10.24
+W6 (2026-11-02)                       0.0815                  0.0917            12.52
+W7 (2026-11-09)                       0.0819                  0.0880             7.45
+W8 (2026-11-16)                       0.0843                  0.0842            -0.12
+
+REFUND ANALYSIS PREVIEW
+-----------------------------------------------------------------
+     city period  delivered_gmv_rs  refunded_gmv_rs  refund_rate_pct
+Bengaluru  Night        4806626.25        184738.82             3.84
+Bengaluru    Day       27962302.45        464301.13             1.66
+ Gurugram  Night        2469618.56         88577.68             3.59
+ Gurugram    Day       14882048.36        249175.22             1.67
+Hyderabad  Night        2420228.80         90710.04             3.75
+Hyderabad    Day       14712791.02        229328.89             1.56
+   Mumbai  Night        4243680.65        153085.98             3.61
+   Mumbai    Day       25506509.35        436079.43             1.71
+

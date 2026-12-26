@@ -1,0 +1,11 @@
+All packages imported successfully.
+
+  pandas         3.0.2
+  numpy          2.4.4
+  matplotlib     3.10.8
+  seaborn        0.13.2
+  scipy          1.18.0
+  statsmodels    0.15.0
+  openpyxl       3.1.5
+  sqlalchemy     2.1.10
+  streamlit      1.58.0

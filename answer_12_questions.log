@@ -1,0 +1,85 @@
+Loading data files …
+  Raw orders (original file)  : 340,249
+  Cleaned delivered orders    : 316,981
+  Cleaned refund rows         : 10,005
+  Experiment assignments      : 42,000
+
+Since-launch delivered : 173,726
+  Night orders         : 29,343
+  Day orders           : 144,383
+Since-launch refunds   : 5,710
+
+Night-enabled stores  : 16
+Launch date           : 2026-09-28
+Last dataset date     : 2026-11-22
+Total calendar nights : 56
+Total fixed night cost: Rs 2,060,800.00
+
+Q12: Building customer-level experiment table …
+  Saved: c:\Users\vaths\Downloads\zippto night owl project\Cleaned_Data\experiment_customer_level.csv
+  Running bootstrap CI (10,000 resamples) …
+  Running permutation test (10,000 permutations) …
+
+Saved: c:\Users\vaths\Downloads\zippto night owl project\Cleaned_Data\answers_12_questions.csv
+Saved: c:\Users\vaths\Downloads\zippto night owl project\Cleaned_Data\analysis_report.txt
+Saved: c:\Users\vaths\Downloads\zippto night owl project\Cleaned_Data\experiment_customer_level.csv
+
+========================================================================
+ZIPPTO NIGHT OWL — 12 QUESTIONS SUMMARY  (v2 corrected)
+========================================================================
+Q     Metric                                                   Value
+------------------------------------------------------------------------
+Q1    Total cleaned delivered orders (all 16 weeks)            316981
+Q2    Net GMV since launch — Bengaluru (Rank 1)                Rs 32,119,888.75
+Q2    Net GMV since launch — Mumbai (Rank 2)                   Rs 29,161,024.59
+Q2    Net GMV since launch — Gurugram (Rank 3)                 Rs 17,013,914.02
+Q2    Net GMV since launch — Hyderabad (Rank 4)                Rs 16,812,980.89
+Q3    Night orders since launch                                29343
+Q3    All delivered orders since launch                        173726
+Q3    Night share (%)                                          16.89%
+Q4    Average GMV — night orders since launch                  Rs 475.08
+Q4    Average GMV — day orders since launch                    Rs 575.3
+Q5    On-time % — night orders since launch                    80.31%
+Q5    On-time % — day orders since launch                      66.58%
+Q6    Contribution margin per order — night since launch       Rs -21.52
+Q6    Contribution margin per order — day since launch         Rs 97.17
+Q6    Total night contribution margin since launch             Rs -631513.43
+Q6    Total day contribution margin since launch               Rs 14030313.76
+Q7    City with most negative night CM per order               Hyderabad
+Q7    Night CM per order — Hyderabad                           Rs -52.14
+Q8    Customers with >= 1 night order since launch             8968
+Q8    Customers with >= 2 night orders (repeat)                7687
+Q8    Night repeat rate (%)                                    85.72%
+Q9    Refund rate — night (refunded GMV / delivered GMV %)     3.71%
+Q9    Refund rate — day (refunded GMV / delivered GMV %)       1.66%
+Q9    LIMITATION                                               Classified by refund-row timestamp (provisional); order IDs do not overlap
+Q10   Duplicate rows removed (from cleaning summary)           3702
+Q10   Expected per instructions                                3702
+Q10   Match                                                    YES
+Q11   Raw UTC rows (source_system == legacy_pos)               102224
+Q11   Source                                                   orders.csv — raw, before deduplication or cleaning
+Q12   Control group — assigned customers                       20902
+Q12   Free-delivery group — assigned customers                 21098
+Q12   Night orders since launch — control total                13589
+Q12   Night orders since launch — free_delivery total          15754
+Q12   Mean night orders per assigned user — control            0.6501
+Q12   Mean night orders per assigned user — free_del           0.7467
+Q12   Percentage lift                                          14.85%
+Q12   Customers with zero night orders — control               16476
+Q12   Customers with zero night orders — free_delivery         16556
+Q12   Observed difference in means (free_del - ctrl)           0.0966
+Q12   Bootstrap 95% CI lower bound                             0.0666
+Q12   Bootstrap 95% CI upper bound                             0.1259
+Q12   Permutation test p-value (two-sided)                     0.0
+Q12   Statistically significant (p < 0.05)                     YES
+Q12   Exp IDs not found in customers.csv                       0
+Q12   Order customer IDs not in experiment table               0
+Q12   Order customer IDs not in customers.csv                  0
+Q12   Pre-launch GMV mean — control                            1972.91
+Q12   Pre-launch GMV mean — free_delivery                      1961.78
+Q12   Pre-launch GMV difference (free_del - ctrl)              -11.13
+Q12   Rand check bootstrap 95% CI                              [-46.68, 24.02]
+Q12   Rand check permutation p-value                           0.5257
+Q12   Rand check: groups balanced (p > 0.05)                   YES
+========================================================================
+All outputs saved to Cleaned_Data/

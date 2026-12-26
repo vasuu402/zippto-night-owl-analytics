@@ -1,0 +1,151 @@
+======================================================================
+FILE    : cleaned_delivered_orders.csv
+ROWS    : 316,981   COLS: 20
+
+Columns & dtypes:
+  order_id                                 str
+  customer_id                              str
+  store_id                                 str
+  rider_id                                 str
+  city                                     str
+  created_at                               str
+  source_system                            str
+  status                                   str
+  gmv                                      float64
+  discount                                 float64
+  delivery_fee                             float64
+  promo_code                               str
+  promised_minutes                         int64
+  delivered_minutes                        float64
+  is_test                                  bool
+  created_at_ist                           str
+  order_date                               str
+  hour                                     int64
+  period                                   str
+  since_launch                             bool
+
+First 3 rows:
+   order_id customer_id store_id rider_id       city            created_at source_system     status     gmv  discount  delivery_fee promo_code  promised_minutes  delivered_minutes  is_test       created_at_ist  order_date  hour period  since_launch
+0  O0070731     C035633   SGUR06  RGUR039   Gurugram  2026-08-24T13:17:47Z    legacy_pos  DELIVERED  675.72       0.0          15.0        NaN                10               13.0    False  2026-08-24 18:47:47  2026-08-24    18    Day         False
+1  O0281663     C000552   SMUM04  RMUM037     Mumbai   2026-11-10 18:02:19           app  DELIVERED  491.49       0.0          15.0        NaN                10                9.0    False  2026-11-10 18:02:19  2026-11-10    18    Day          True
+2  O0129039     C001505   SBEN04  RBEN045  Bengaluru   2026-09-22 07:25:16           app  DELIVERED  953.03       0.0          15.0        NaN                10               10.0    False  2026-09-22 07:25:16  2026-09-22     7    Day         False
+
+======================================================================
+FILE    : cleaned_refunds.csv
+ROWS    : 10,005   COLS: 20
+
+Columns & dtypes:
+  order_id                                 str
+  customer_id                              str
+  store_id                                 str
+  rider_id                                 str
+  city                                     str
+  created_at                               str
+  source_system                            str
+  status                                   str
+  gmv                                      float64
+  discount                                 float64
+  delivery_fee                             float64
+  promo_code                               float64
+  promised_minutes                         int64
+  delivered_minutes                        float64
+  is_test                                  bool
+  created_at_ist                           str
+  order_date                               str
+  hour                                     int64
+  period                                   str
+  since_launch                             bool
+
+First 3 rows:
+     order_id customer_id store_id rider_id    city           created_at source_system    status     gmv  discount  delivery_fee  promo_code  promised_minutes  delivered_minutes  is_test       created_at_ist  order_date  hour period  since_launch
+0  O0306630-R     C006894   SMUM00  RMUM035  Mumbai  2026-11-19 17:30:18           app  REFUNDED -369.65       0.0           0.0         NaN                10                NaN    False  2026-11-19 17:30:18  2026-11-19    17    Day          True
+1  O0191471-R     C035442   SMUM02  RMUM028  Mumbai  2026-10-07 08:55:34           app  REFUNDED -348.86       0.0           0.0         NaN                15                NaN    False  2026-10-07 08:55:34  2026-10-07     8    Day          True
+2  O0161157-R     C032232   SMUM00  RMUM024  Mumbai  2026-10-04 01:51:18           app  REFUNDED -545.61       0.0           0.0         NaN                10                NaN    False  2026-10-04 01:51:18  2026-10-04     1  Night          True
+
+======================================================================
+FILE    : cleaned_all_orders.csv
+ROWS    : 335,647   COLS: 20
+
+Columns & dtypes:
+  order_id                                 str
+  customer_id                              str
+  store_id                                 str
+  rider_id                                 str
+  city                                     str
+  created_at                               str
+  source_system                            str
+  status                                   str
+  gmv                                      float64
+  discount                                 float64
+  delivery_fee                             float64
+  promo_code                               str
+  promised_minutes                         int64
+  delivered_minutes                        float64
+  is_test                                  bool
+  created_at_ist                           str
+  order_date                               str
+  hour                                     int64
+  period                                   str
+  since_launch                             bool
+
+First 3 rows:
+   order_id customer_id store_id rider_id       city            created_at source_system     status     gmv  discount  delivery_fee promo_code  promised_minutes  delivered_minutes  is_test       created_at_ist  order_date  hour period  since_launch
+0  O0070731     C035633   SGUR06  RGUR039   Gurugram  2026-08-24T13:17:47Z    legacy_pos  DELIVERED  675.72       0.0          15.0        NaN                10               13.0    False  2026-08-24 18:47:47  2026-08-24    18    Day         False
+1  O0281663     C000552   SMUM04  RMUM037     Mumbai   2026-11-10 18:02:19           app  DELIVERED  491.49       0.0          15.0        NaN                10                9.0    False  2026-11-10 18:02:19  2026-11-10    18    Day          True
+2  O0129039     C001505   SBEN04  RBEN045  Bengaluru   2026-09-22 07:25:16           app  DELIVERED  953.03       0.0          15.0        NaN                10               10.0    False  2026-09-22 07:25:16  2026-09-22     7    Day         False
+
+======================================================================
+FILE    : data_quality_summary.csv
+ROWS    : 12   COLS: 2
+
+Columns & dtypes:
+  Metric                                   str
+  Value                                    int64
+
+First 3 rows:
+                   Metric   Value
+0          Raw order rows  340249
+1  Duplicate rows removed    3702
+2     Test orders removed     900
+
+======================================================================
+FILE    : experiment_assignment.csv  (root)
+ROWS    : 42,000   COLS: 3
+  customer_id                              str
+  experiment_group                         str
+  assigned_at                              str
+
+First 3 rows:
+  customer_id experiment_group assigned_at
+0     C000000          control  2026-09-28
+1     C000001    free_delivery  2026-09-28
+2     C000002    free_delivery  2026-09-28
+
+======================================================================
+FILE    : cost_rider_by_hour.csv  (root)
+    hour  rider_cost_per_order
+0      0                  58.0
+1      1                  58.0
+2      2                  58.0
+3      3                  58.0
+4      4                  42.0
+5      5                  42.0
+6      6                  34.0
+7      7                  34.0
+8      8                  34.0
+9      9                  34.0
+10    10                  34.0
+11    11                  34.0
+12    12                  34.0
+13    13                  34.0
+14    14                  34.0
+15    15                  34.0
+16    16                  34.0
+17    17                  34.0
+18    18                  34.0
+19    19                  34.0
+20    20                  34.0
+21    21                  34.0
+22    22                  42.0
+23    23                  42.0
+

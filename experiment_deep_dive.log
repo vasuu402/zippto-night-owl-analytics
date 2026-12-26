@@ -1,0 +1,93 @@
+Loading files ...
+  Since-launch delivered : 173,726
+    Night orders         : 29,343  (weeks 1-8)
+    Day orders           : 144,383
+  Total calendar nights  : 56
+  Night-enabled stores   : 16
+
+  Night orders matched to experiment : 29,343
+  Day   orders matched to experiment : 144,383
+
+====================================================================
+SECTION 1 - OVERALL EXPERIMENT COMPARISON
+====================================================================
+Saved: c:\Users\vaths\Downloads\zippto night owl project\Cleaned_Data\experiment_overall_comparison.csv
+
+  Metric                                       Control   Free-delivery      Lift
+  ------------------------------------  --------------  --------------  --------
+  Assigned customers                            20,902          21,098          
+  Customers with >=1 night order                 4,426           4,542          
+  Night conversion rate (%)                      21.18           21.53          
+  Total night orders                            13,589          15,754          
+  Night orders / assigned user                  0.6501          0.7467   +14.86%
+  Avg GMV per night order (Rs)                  474.54          475.54          
+  Avg CM per night order (Rs)                    -8.31          -32.91          
+  Total night CM (Rs)                      -112,991.48     -518,521.94          
+
+  Total fixed night store cost (16 stores x 56 nights): Rs 2,060,800
+  Night store cost method: allocated per store x calendar-night cell.
+
+====================================================================
+SECTION 2 - WEEKLY NOVELTY-EFFECT ANALYSIS
+====================================================================
+Saved: c:\Users\vaths\Downloads\zippto night owl project\Cleaned_Data\experiment_weekly_effect.csv
+
+  Wk   Period                   Ctrl ord/user  FD ord/user   Lift%  Ctrl orders  FD orders
+  ---- ----------------------- -------------- ------------ ------- ------------ ----------
+  1    2026-09-28 to 2026-10-04         0.0794       0.1084  +36.5%        1,659      2,287
+  2    2026-10-05 to 2026-10-11         0.0789       0.1003  +27.1%        1,649      2,117
+  3    2026-10-12 to 2026-10-18         0.0851       0.0954  +12.1%        1,779      2,012
+  4    2026-10-19 to 2026-10-25         0.0790       0.0904  +14.4%        1,652      1,908
+  5    2026-10-26 to 2026-11-01         0.0801       0.0883  +10.2%        1,675      1,863
+  6    2026-11-02 to 2026-11-08         0.0815       0.0917  +12.5%        1,703      1,934
+  7    2026-11-09 to 2026-11-15         0.0819       0.0880   +7.5%        1,711      1,856
+  8    2026-11-16 to 2026-11-22         0.0843       0.0842   -0.1%        1,761      1,777
+
+  Overall trend  : DECREASING  - novelty effect fading
+  Denominator    : all assigned customers each week (control=20,902, free_delivery=21,098)
+
+====================================================================
+SECTION 3 - DAYTIME BEHAVIOUR ANALYSIS
+====================================================================
+Saved: c:\Users\vaths\Downloads\zippto night owl project\Cleaned_Data\experiment_segment_analysis.csv
+
+  Segment         Group            Assigned  Day orders  Day ord/cust  Cust w/day ord
+  --------------- --------------- --------- ----------- ------------- ---------------
+  day_only_user   control            16,476      56,404        3.4234          14,272
+  day_only_user   free_delivery      16,556      57,137        3.4511          14,340
+  night_user      control             4,426      15,108        3.4135           3,815
+  night_user      free_delivery       4,542      15,734        3.4641           3,925
+
+  Avg day orders/customer - night users    : 3.4388
+  Avg day orders/customer - day-only users : 3.4372
+  Night users place 1.00x as many day orders as day-only users.
+
+====================================================================
+EXPERIMENT DEEP DIVE - FINAL SUMMARY
+====================================================================
+
+  SECTION 1: OVERALL COMPARISON
+  ----------------------------------------
+  Control        : 20,902 assigned | 13,589 night orders | 0.6501 orders/user
+                   Avg GMV Rs 474.54 | Avg CM Rs -8.31/order | Total CM Rs -112,991.48
+  Free-delivery  : 21,098 assigned | 15,754 night orders | 0.7467 orders/user
+                   Avg GMV Rs 475.54 | Avg CM Rs -32.91/order | Total CM Rs -518,521.94
+  Lift           : +14.86%
+
+  SECTION 2: WEEKLY TREND
+  ----------------------------------------
+  Weeks analysed : 8
+  Trend          : DECREASING  - novelty effect fading
+
+  SECTION 3: DAYTIME BEHAVIOUR
+  ----------------------------------------
+  Night users    : 3.4388 day orders/customer
+  Day-only users : 3.4372 day orders/customer
+  Ratio          : 1.00x  (night users are more active overall)
+
+  OUTPUT FILES
+  ----------------------------------------
+  Cleaned_Data/experiment_overall_comparison.csv
+  Cleaned_Data/experiment_weekly_effect.csv
+  Cleaned_Data/experiment_segment_analysis.csv
+

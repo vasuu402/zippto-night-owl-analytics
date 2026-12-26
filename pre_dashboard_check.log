@@ -1,0 +1,215 @@
+=================================================================
+FILE  : cleaned_delivered_orders.csv
+ROWS  : 316,981   COLS: 20
+  order_id                                 str           nulls=0
+  customer_id                              str           nulls=0
+  store_id                                 str           nulls=0
+  rider_id                                 str           nulls=0
+  city                                     str           nulls=0
+  created_at                               str           nulls=0
+  source_system                            str           nulls=0
+  status                                   str           nulls=0
+  gmv                                      float64       nulls=0
+  discount                                 float64       nulls=0
+  delivery_fee                             float64       nulls=0
+  promo_code                               str           nulls=259,991
+  promised_minutes                         int64         nulls=0
+  delivered_minutes                        float64       nulls=0
+  is_test                                  bool          nulls=0
+  created_at_ist                           str           nulls=0
+  order_date                               str           nulls=0
+  hour                                     int64         nulls=0
+  period                                   str           nulls=0
+  since_launch                             bool          nulls=0
+Sample (2 rows):
+   order_id customer_id store_id rider_id      city            created_at source_system     status     gmv  discount  delivery_fee promo_code  promised_minutes  delivered_minutes  is_test       created_at_ist  order_date  hour period  since_launch
+0  O0070731     C035633   SGUR06  RGUR039  Gurugram  2026-08-24T13:17:47Z    legacy_pos  DELIVERED  675.72       0.0          15.0        NaN                10               13.0    False  2026-08-24 18:47:47  2026-08-24    18    Day         False
+1  O0281663     C000552   SMUM04  RMUM037    Mumbai   2026-11-10 18:02:19           app  DELIVERED  491.49       0.0          15.0        NaN                10                9.0    False  2026-11-10 18:02:19  2026-11-10    18    Day          True
+
+=================================================================
+FILE  : cleaned_refunds.csv
+ROWS  : 10,005   COLS: 20
+  order_id                                 str           nulls=0
+  customer_id                              str           nulls=0
+  store_id                                 str           nulls=0
+  rider_id                                 str           nulls=0
+  city                                     str           nulls=0
+  created_at                               str           nulls=0
+  source_system                            str           nulls=0
+  status                                   str           nulls=0
+  gmv                                      float64       nulls=0
+  discount                                 float64       nulls=0
+  delivery_fee                             float64       nulls=0
+  promo_code                               float64       nulls=10,005
+  promised_minutes                         int64         nulls=0
+  delivered_minutes                        float64       nulls=10,005
+  is_test                                  bool          nulls=0
+  created_at_ist                           str           nulls=0
+  order_date                               str           nulls=0
+  hour                                     int64         nulls=0
+  period                                   str           nulls=0
+  since_launch                             bool          nulls=0
+Sample (2 rows):
+     order_id customer_id store_id rider_id    city           created_at source_system    status     gmv  discount  delivery_fee  promo_code  promised_minutes  delivered_minutes  is_test       created_at_ist  order_date  hour period  since_launch
+0  O0306630-R     C006894   SMUM00  RMUM035  Mumbai  2026-11-19 17:30:18           app  REFUNDED -369.65       0.0           0.0         NaN                10                NaN    False  2026-11-19 17:30:18  2026-11-19    17    Day          True
+1  O0191471-R     C035442   SMUM02  RMUM028  Mumbai  2026-10-07 08:55:34           app  REFUNDED -348.86       0.0           0.0         NaN                15                NaN    False  2026-10-07 08:55:34  2026-10-07     8    Day          True
+
+=================================================================
+FILE  : cleaned_all_orders.csv
+ROWS  : 335,647   COLS: 20
+  order_id                                 str           nulls=0
+  customer_id                              str           nulls=0
+  store_id                                 str           nulls=0
+  rider_id                                 str           nulls=0
+  city                                     str           nulls=0
+  created_at                               str           nulls=0
+  source_system                            str           nulls=0
+  status                                   str           nulls=0
+  gmv                                      float64       nulls=0
+  discount                                 float64       nulls=0
+  delivery_fee                             float64       nulls=0
+  promo_code                               str           nulls=277,075
+  promised_minutes                         int64         nulls=0
+  delivered_minutes                        float64       nulls=18,666
+  is_test                                  bool          nulls=0
+  created_at_ist                           str           nulls=0
+  order_date                               str           nulls=0
+  hour                                     int64         nulls=0
+  period                                   str           nulls=0
+  since_launch                             bool          nulls=0
+Sample (2 rows):
+   order_id customer_id store_id rider_id      city            created_at source_system     status     gmv  discount  delivery_fee promo_code  promised_minutes  delivered_minutes  is_test       created_at_ist  order_date  hour period  since_launch
+0  O0070731     C035633   SGUR06  RGUR039  Gurugram  2026-08-24T13:17:47Z    legacy_pos  DELIVERED  675.72       0.0          15.0        NaN                10               13.0    False  2026-08-24 18:47:47  2026-08-24    18    Day         False
+1  O0281663     C000552   SMUM04  RMUM037    Mumbai   2026-11-10 18:02:19           app  DELIVERED  491.49       0.0          15.0        NaN                10                9.0    False  2026-11-10 18:02:19  2026-11-10    18    Day          True
+
+=================================================================
+FILE  : experiment_overall_comparison.csv
+ROWS  : 2   COLS: 10
+  experiment_group                         str           nulls=0
+  assigned_customers                       int64         nulls=0
+  customers_with_night_order               int64         nulls=0
+  night_conversion_rate_pct                float64       nulls=0
+  total_night_orders                       int64         nulls=0
+  night_orders_per_assigned                float64       nulls=0
+  avg_night_gmv_per_order                  float64       nulls=0
+  avg_cm_per_night_order                   float64       nulls=0
+  total_night_cm                           float64       nulls=0
+  pct_lift_vs_control                      float64       nulls=0
+Sample (2 rows):
+  experiment_group  assigned_customers  customers_with_night_order  night_conversion_rate_pct  total_night_orders  night_orders_per_assigned  avg_night_gmv_per_order  avg_cm_per_night_order  total_night_cm  pct_lift_vs_control
+0          control               20902                        4426                      21.18               13589                     0.6501                   474.54                   -8.31      -112991.48                 0.00
+1    free_delivery               21098                        4542                      21.53               15754                     0.7467                   475.54                  -32.91      -518521.94                14.86
+
+=================================================================
+FILE  : experiment_weekly_effect.csv
+ROWS  : 16   COLS: 8
+  week_num                                 int64         nulls=0
+  week_start                               str           nulls=0
+  week_end                                 str           nulls=0
+  experiment_group                         str           nulls=0
+  assigned_customers                       int64         nulls=0
+  night_orders                             int64         nulls=0
+  active_customers                         int64         nulls=0
+  night_orders_per_assigned                float64       nulls=0
+Sample (2 rows):
+   week_num  week_start    week_end experiment_group  assigned_customers  night_orders  active_customers  night_orders_per_assigned
+0         1  2026-09-28  2026-10-04          control               20902          1659              1382                     0.0794
+1         1  2026-09-28  2026-10-04    free_delivery               21098          2287              1809                     0.1084
+
+=================================================================
+FILE  : experiment_customer_level.csv
+ROWS  : 42,000   COLS: 4
+  customer_id                              str           nulls=0
+  experiment_group                         str           nulls=0
+  night_orders                             int64         nulls=0
+  zero_night_orders                        int64         nulls=0
+Sample (2 rows):
+  customer_id experiment_group  night_orders  zero_night_orders
+0     C000000          control             0                  1
+1     C000001    free_delivery             0                  1
+
+=================================================================
+FILE  : experiment_segment_analysis.csv
+ROWS  : 4   COLS: 6
+  experiment_group                         str           nulls=0
+  night_user_flag                          str           nulls=0
+  assigned_customers                       int64         nulls=0
+  total_day_orders                         int64         nulls=0
+  customers_with_day_orders                int64         nulls=0
+  day_orders_per_assigned_customer         float64       nulls=0
+Sample (2 rows):
+  experiment_group night_user_flag  assigned_customers  total_day_orders  customers_with_day_orders  day_orders_per_assigned_customer
+0          control   day_only_user               16476             56404                      14272                            3.4234
+1    free_delivery   day_only_user               16556             57137                      14340                            3.4511
+
+=================================================================
+FILE  : answers_12_questions.csv
+ROWS  : 52   COLS: 3
+  Question                                 str           nulls=0
+  Metric                                   str           nulls=0
+  Value                                    str           nulls=0
+Sample (2 rows):
+  Question                                         Metric             Value
+0       Q1  Total cleaned delivered orders (all 16 weeks)            316981
+1       Q2      Net GMV since launch — Bengaluru (Rank 1)  Rs 32,119,888.75
+
+=================================================================
+FILE  : stores.csv
+ROWS  : 28   COLS: 3
+  store_id                                 str           nulls=0
+  city                                     str           nulls=0
+  night_enabled                            bool          nulls=0
+Sample (2 rows):
+  store_id       city  night_enabled
+0   SBEN00  Bengaluru           True
+1   SBEN01  Bengaluru           True
+
+=================================================================
+FILE  : cost_rider_by_hour.csv
+ROWS  : 24   COLS: 2
+  hour                                     int64         nulls=0
+  rider_cost_per_order                     float64       nulls=0
+Sample (2 rows):
+   hour  rider_cost_per_order
+0     0                  58.0
+1     1                  58.0
+
+=================================================================
+FILE  : cost_sheet.json  (JSON)
+{
+  "gross_margin_on_goods": 0.22,
+  "packaging_cost_per_order": 7.0,
+  "night_store_cost_per_store_per_night_inr": 2300.0,
+  "notes": "Net revenue = 22% of (GMV - discount) + delivery fee. Night store cost applies to night-enabled stores for every night (00:00-04:00 IST) since launch, spread over that store-night's orders."
+}
+
+=================================================================
+FILE  : experiment_assignment.csv
+ROWS  : 42,000   COLS: 3
+  customer_id                              str           nulls=0
+  experiment_group                         str           nulls=0
+  assigned_at                              str           nulls=0
+Sample (2 rows):
+  customer_id experiment_group assigned_at
+0     C000000          control  2026-09-28
+1     C000001    free_delivery  2026-09-28
+
+=================================================================
+SANITY CHECKS - cleaned_delivered_orders.csv
+  date range   : 2026-08-03 to 2026-11-22
+  cities       : ['Bengaluru', 'Gurugram', 'Hyderabad', 'Mumbai']
+  since_launch : {True: 173726, False: 143255}
+  hour range   : 0 - 23
+  period vals  : {'Day': 287638, 'Night': 29343}
+
+  refunds rows : 10,005
+  refund cities: ['Bengaluru', 'Gurugram', 'Hyderabad', 'Mumbai']
+  refund gmv sample: count    10005.000000
+mean      -337.286702
+std        220.965660
+min      -3166.670000
+25%       -432.380000
+50%       -286.620000
+75%       -180.450000
+max        -24.550000
+Name: gmv, dtype: float64

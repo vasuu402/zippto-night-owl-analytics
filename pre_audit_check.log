@@ -1,0 +1,30 @@
+Raw orders.csv rows              : 340,249
+source_system == legacy_pos      : 102,224
+
+customers.csv rows               : 42,000
+customer_id unique               : 42,000
+
+experiment_assignment rows       : 42,000
+experiment groups                : {'free_delivery': 21098, 'control': 20902}
+
+Exp IDs not in customers.csv     : 0
+Customer IDs not in exp          : 0
+
+Order customer IDs not in exp    : 0
+Order customer IDs not in cust   : 0
+
+Since-launch night orders        : 29,343
+Assigned customers total         : 42,000
+Assigned with zero night orders  : 33,032
+                    count      mean       std  min  25%  50%  75%   max
+experiment_group                                                       
+control           20902.0  0.650129  1.457865  0.0  0.0  0.0  0.0  11.0
+free_delivery     21098.0  0.746706  1.634585  0.0  0.0  0.0  0.0  11.0
+
+Pre-launch GMV per group (all assigned, incl zero-order):
+                    count         mean  ...        75%       max
+experiment_group                        ...                     
+control           20902.0  1972.910632  ...  2877.2625  16638.42
+free_delivery     21098.0  1961.779445  ...  2828.1675  17839.58
+
+[2 rows x 8 columns]
